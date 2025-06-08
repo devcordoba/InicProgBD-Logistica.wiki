@@ -19,7 +19,7 @@ Para la comunicación interna se habilitó un canal en **Discord**, y se acordó
 
 ---
 
-# ☀️ Daily Stand-up
+# ☀️ Daily Stand-up – Sprint 0
 
 ## 📅 27/05/2025
 
@@ -43,6 +43,7 @@ Para la comunicación interna se habilitó un canal en **Discord**, y se acordó
 
 - ✅ Configuré el tablero Kanban con columnas: *Backlog*, *En Progreso*, *En Revisión*, *Finalizado*.  
 - 🧠 Vincularé *issues* al tablero y definiré etiquetas personalizadas.
+- ⚠️ Sin bloqueos por ahora.
 
 ---
 
@@ -50,6 +51,8 @@ Para la comunicación interna se habilitó un canal en **Discord**, y se acordó
 
 - ✅ Escribí un primer borrador del README con la descripción del objetivo del proyecto.  
 - ✅ Revisión preliminar de requerimientos funcionales del cliente.
+- 🧠 Continuar con definición de funcionalidades base.  
+- ⚠️ Ningún inconveniente.
 
 ---
 
@@ -61,3 +64,41 @@ Para la comunicación interna se habilitó un canal en **Discord**, y se acordó
 
 ---
 
+## 📊 Review – Sprint 0 (03/06/2025)
+
+- ✅ Se presentó y validó la estructura del repositorio, incluyendo ramas, etiquetas y el Project Board.
+- 📁 Se cargó el README inicial con la descripción general del proyecto.
+- 🧾 Se documentó la planificación en la Wiki con tareas e integrantes.
+- 🎯 Todas las tareas del Sprint 0 fueron completadas según lo previsto.
+- 💬 Se realizó una reunión corta para repasar avances y dudas técnicas.
+
+---
+
+## 🧠 Retrospective – Sprint 0 (03/06/2025)
+
+### ✅ Lo que salió bien
+- Buena comunicación inicial en Discord.
+- Coordinación ágil para organizar el repositorio y asignar tareas.
+- Todos los miembros participaron activamente.
+
+### ⚠️ Lo que se puede mejorar
+- Falta definir un horario fijo para las dailies.
+- No se asignó un responsable por cada tarea en algunos casos.
+
+### 🎯 Acciones a implementar
+- Establecer horario fijo de daily (ej: 10:00 hs por Discord).
+- Usar etiquetas de prioridad y asignaciones claras en el tablero Kanban.
+- Rotar el rol de facilitador de la daily por sprint.
+
+---
+
+## 🆕 Novedades del Equipo
+
+| Fecha       | Novedad                                                                 |
+|-------------|-------------------------------------------------------------------------|
+| 27/05/2025  | Se conformó el equipo y se asignaron tareas iniciales.                 |
+| 28/05/2025  | Se activó la Wiki y el Project Board de GitHub.                        |
+| 29/05/2025  | Se debatieron tecnologías posibles para el stack técnico del sistema.  |
+| 03/06/2025  | Finalización del Sprint 0 y planificación del Sprint 1.                |
+
+---
